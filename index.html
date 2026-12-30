@@ -6,60 +6,358 @@
   <meta name="color-scheme" content="light dark">
   <meta name="robots" content="noindex, nofollow">
   <meta name="google-site-verification" content="7yK76MYWZx2okqUyBYvE6GE9K7b4EPYmIaiof2tSEDA">
-  <meta name="description" content="Wooutfit es tu armario digital y estilista personal con IA: guarda prendas, crea outfits y recibe ideas de estilo. Información legal, privacidad y soporte.">
-  <title>Inicio · Wooutfit</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Wooutfit — Tu armario digital y estilista con IA</title>
+  <meta name="description" content="Guarda tus prendas con fotos, crea outfits con lo que ya tienes y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <link rel="canonical" href="https://wooutfit.com/">
+  <meta name="theme-color" content="#FAF2E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12100E" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Wooutfit">
+  <meta property="og:url" content="https://wooutfit.com/">
+  <meta property="og:title" content="Wooutfit — Tu armario digital y estilista con IA">
+  <meta property="og:description" content="Guarda tus prendas con fotos, crea outfits con lo que ya tienes y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <meta property="og:image" content="https://wooutfit.com/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wooutfit: tu armario digital y estilista con IA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wooutfit — Tu armario digital y estilista con IA">
+  <meta name="twitter:description" content="Guarda tus prendas con fotos, crea outfits con lo que ya tienes y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <meta name="twitter:image" content="https://wooutfit.com/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Wooutfit: tu armario digital y estilista con IA">
+
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="landing.css">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <div class="site-header-inner">
-      <a class="brand" href="./">Wooutfit</a>
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Wooutfit, inicio">
+        <img src="assets/images/icon-192.png" width="42" height="42" alt="">
+        <span>Wooutfit</span>
+      </a>
+
       <nav class="site-nav" aria-label="Navegación principal">
-          <a href="./" aria-current="page">Inicio</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="terminos/">Términos</a>
+        <a href="privacidad/">Privacidad</a>
+        <a href="eliminar-cuenta/">Eliminar cuenta</a>
+        <a href="soporte/">Soporte</a>
+      </nav>
+
+      <details class="mobile-nav">
+        <summary>Menú</summary>
+        <nav aria-label="Navegación principal móvil">
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#funciones">Funciones</a>
+          <a href="#preguntas">Preguntas</a>
           <a href="terminos/">Términos</a>
           <a href="privacidad/">Privacidad</a>
           <a href="eliminar-cuenta/">Eliminar cuenta</a>
           <a href="soporte/">Soporte</a>
-      </nav>
+        </nav>
+      </details>
     </div>
   </header>
-  <main id="contenido" class="page">
-    <header>
-      <p class="eyebrow">Wooutfit</p>
-      <h1>Wooutfit</h1>
-      <p class="lead">Tu armario digital y estilista personal con IA. Guarda prendas, crea outfits y recibe ideas de estilo.</p>
-    </header>
-    <section class="support-box" aria-label="Sobre Wooutfit">
-      <p class="eyebrow">Sobre Wooutfit</p>
-      <p><strong>Wooutfit</strong> es una aplicación móvil de armario digital y estilista personal con inteligencia artificial. Permite guardar prendas con fotos, organizar el armario, crear y guardar outfits y pedir ideas de estilo. Las funciones de IA se usan únicamente para proponer combinaciones de ropa y reconocer prendas a partir de una foto.</p>
-      <p><strong>Uso responsable de la IA:</strong> Wooutfit no genera ni permite generar imágenes íntimas o sexuales no consentidas (NCII, non-consensual intimate imagery), desnudos, deepfakes ni contenido sexual, y no utiliza las APIs de Google para crear, difundir o facilitar ese tipo de contenido. El uso de las APIs de Google se limita a la autenticación («Continuar con Google») y a las funciones de estilo descritas.</p>
-      <p>Si tienes dudas o quieres reportar un uso indebido, escríbenos a <a href="mailto:wooutfit.support@gmail.com">wooutfit.support@gmail.com</a>.</p>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Armario digital y estilista con IA</p>
+          <h1 id="hero-title">Tu armario, por fin en orden.</h1>
+          <p class="lead">Guarda tus prendas, crea outfits con lo que ya tienes y pide ideas de estilo a tu estilista con IA.</p>
+
+          <!-- Insignias de tiendas: se activan cambiando STORE_LINKS al final de esta página. -->
+          <div class="store-badges" role="group" aria-label="Aplicación próximamente en las tiendas">
+            <a class="store-badge is-coming-soon" data-store="apple" aria-disabled="true" aria-label="App Store: próximamente" data-live-label="Descargar Wooutfit en App Store">
+              <span class="store-badge-soon">Próximamente</span>
+              <img class="store-badge-img store-badge-apple" src="assets/store-badges/app-store-es.svg" width="168" height="56" alt="App Store">
+            </a>
+            <a class="store-badge is-coming-soon" data-store="google" aria-disabled="true" aria-label="Google Play: próximamente" data-live-label="Descargar Wooutfit en Google Play">
+              <span class="store-badge-soon">Próximamente</span>
+              <img class="store-badge-img store-badge-google" src="assets/store-badges/google-play-es.png" width="165" height="64" alt="Google Play">
+            </a>
+          </div>
+          <p class="hero-note">Muy pronto en App Store y Google Play. La app está en fase de pruebas.</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-frame">
+            <img src="assets/images/screenshot-inicio.webp" width="800" height="1739" alt="Pantalla de Inicio de Wooutfit con el estilista personal, el acceso al armario y las prendas añadidas recientemente" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+      </div>
     </section>
-    <nav class="cards" aria-label="Secciones">
-      <a class="card" href="terminos/">
-        <span class="card-title">Términos de uso</span>
-        <span class="card-text">Condiciones para usar Wooutfit, tu armario digital y las funciones de IA.</span>
-      </a>
-      <a class="card" href="privacidad/">
-        <span class="card-title">Política de privacidad</span>
-        <span class="card-text">Qué datos usa Wooutfit, para qué, con quién se comparten y cómo controlarlos.</span>
-      </a>
-      <a class="card" href="eliminar-cuenta/">
-        <span class="card-title">Eliminar cuenta y datos</span>
-        <span class="card-text">Cómo eliminar tu cuenta de Wooutfit y tus datos, desde la app o sin acceder a ella.</span>
-      </a>
-      <a class="card" href="soporte/">
-        <span class="card-title">Soporte</span>
-        <span class="card-text">Correo de contacto para dudas o incidencias.</span>
-      </a>
-    </nav>
+
+    <section class="section" id="como-funciona" aria-labelledby="como-funciona-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2 id="como-funciona-title">Tres pasos y tu armario empieza a trabajar.</h2>
+          <p class="section-lead">Sin complicaciones: añade lo que tienes, deja que la IA te ayude a combinarlo y guarda los looks que te gusten.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Sube tu ropa</h3>
+            <p>Haz una foto de cada prenda o elige una de tu galería. Rellena los detalles a mano o deja que el reconocimiento con IA te proponga nombre, categoría, color, estilo y temporada; tú revisas antes de guardar.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Recibe outfits con lo que ya tienes</h3>
+            <p>Cuéntale al estilista la ocasión, la temporada o el estilo que buscas. Te propone combinaciones con las prendas que has añadido a tu armario y no usa las que tengas marcadas «En lavado».</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Guárdalos</h3>
+            <p>Cuando una propuesta te guste, guárdala en Studio como outfit para tenerla a mano cuando la necesites.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="funciones" aria-labelledby="funciones-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Funciones</p>
+          <h2 id="funciones-title">Lo que hace Wooutfit, sin adornos.</h2>
+          <p class="section-lead">Herramientas pensadas para organizar tu ropa y sacarle más partido a lo que ya tienes.</p>
+        </header>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M9 4.5 5 6.5l1.2 3.8L8 9.4V20h8V9.4l1.8.9L19 6.5l-4-2a3 3 0 0 1-6 0Z"/></svg>
+            </span>
+            <h3>Armario con fotos</h3>
+            <p>Añade prendas con foto desde la cámara o la galería y tenlas ordenadas por categoría, color, temporada, estilo y favoritos.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3.5 13.7 8l4.5 1.7-4.5 1.7L12 16l-1.7-4.6L5.8 9.7 10.3 8 12 3.5Z"/><path d="M19 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></svg>
+            </span>
+            <h3>Outfits con IA</h3>
+            <p>Pide ideas al estilista para una ocasión, temporada o estilo concreto y recibe propuestas hechas con tus prendas.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M4 8.5h3l1.5-2h7L17 8.5h3v10H4v-10Z"/><circle cx="12" cy="13.3" r="3.2"/></svg>
+            </span>
+            <h3>Reconocimiento por foto</h3>
+            <p>Haz una foto de una prenda y la IA propone sus datos para que solo tengas que revisarlos y confirmarlos.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3.5s6 6.2 6 10.3a6 6 0 0 1-12 0C6 9.7 12 3.5 12 3.5Z"/></svg>
+            </span>
+            <h3>Prendas «En lavado»</h3>
+            <p>Marca una prenda como «En lavado» para que el estilista no la sugiera mientras está lavándose o secándose.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 20s-7-4.4-7-9.6A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7 3.1C19 15.6 12 20 12 20Z"/></svg>
+            </span>
+            <h3>Favoritos</h3>
+            <p>Marca tus prendas y outfits preferidos para encontrarlos de un vistazo.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 18.5h9a3.5 3.5 0 0 0 .6-6.95A5 5 0 0 0 8 10.4a4 4 0 0 0 0 8.1Z"/><path d="M7 4v2M3.8 5.8l1.4 1.4M2.5 10.5H4.5"/></svg>
+            </span>
+            <h3>Tiempo en Inicio</h3>
+            <p>Si lo activas, verás la previsión de tu zona con tu ubicación aproximada y podrás aplicarla al estilista.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3>Modo claro y oscuro</h3>
+            <p>Elige el tema claro, el oscuro o deja que siga la apariencia del sistema.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M7 18h9.2a3.6 3.6 0 0 0 .6-7.1A5.4 5.4 0 0 0 7.2 9.8 4.2 4.2 0 0 0 7 18Z"/><path d="M9.5 13.5h5M12 11v5"/></svg>
+            </span>
+            <h3>Sincronización en la nube</h3>
+            <p>Tu armario y tus outfits se guardan con tu cuenta para recuperarlos en otro dispositivo.</p>
+          </article>
+        </div>
+
+        <div class="gallery" aria-label="Capturas de la aplicación Wooutfit">
+          <figure>
+            <img src="assets/images/screenshot-inicio.webp" width="800" height="1739" alt="Pantalla de inicio de Wooutfit con el estilista personal y las prendas añadidas recientemente" loading="lazy" decoding="async">
+            <figcaption>Inicio, con el estilista y tus prendas recientes.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/screenshot-armario.webp" width="800" height="1739" alt="Pantalla Mi armario de Wooutfit con búsqueda, categorías y prendas con su foto" loading="lazy" decoding="async">
+            <figcaption>Mi armario, ordenado y con fotos.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/screenshot-prenda.webp" width="800" height="1739" alt="Detalle de una prenda en Wooutfit con la foto grande y el estado En lavado" loading="lazy" decoding="async">
+            <figcaption>Detalle de una prenda y su estado.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/screenshot-outfit.webp" width="800" height="1739" alt="Un outfit guardado en Wooutfit con las prendas que lo componen" loading="lazy" decoding="async">
+            <figcaption>Un outfit guardado en Studio.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacidad" aria-labelledby="privacidad-title">
+      <div class="container privacy-grid">
+        <div class="privacy-copy">
+          <p class="eyebrow">Privacidad y control</p>
+          <h2 id="privacidad-title">Tu armario es tuyo. Y lo cuidamos.</h2>
+          <p>En Wooutfit tus fotos y tus outfits se guardan en un espacio privado. Tú decides cuándo usar las funciones de IA y puedes eliminar tu cuenta desde la propia app.</p>
+          <div class="privacy-actions">
+            <a class="btn btn-primary" href="privacidad/">Leer la política de privacidad</a>
+            <a class="btn" href="eliminar-cuenta/">Eliminar cuenta y datos</a>
+          </div>
+        </div>
+
+        <div class="privacy-panel">
+          <ul>
+            <li>
+              <h3>Armario privado</h3>
+              <p>Las fotos se guardan en un espacio privado con acceso solo para tu cuenta. Sin publicidad ni rastreadores de terceros.</p>
+            </li>
+            <li>
+              <h3>La IA solo se usa con tu consentimiento</h3>
+              <p>Antes de usar el estilista o el reconocimiento te pedimos permiso. Puedes cancelar sin enviar nada.</p>
+            </li>
+            <li>
+              <h3>Elimina tu cuenta cuando quieras</h3>
+              <p>Desde Perfil → Cuenta → Eliminar cuenta o desde la página web de eliminación. Borra tu perfil, prendas, outfits, fotos y métricas asociadas.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="preguntas" aria-labelledby="preguntas-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="preguntas-title">Lo que suele preguntarse.</h2>
+        </header>
+
+        <div class="faq">
+          <details>
+            <summary>¿Qué hace la IA con mis fotos?</summary>
+            <div class="faq-answer">
+              <p>Tus fotos se guardan en tu armario privado. Cuando decides usar «Reconocer prenda», la app envía una copia reducida de la foto a Google Gemini solo después de que aceptas la pantalla de consentimiento; sirve para proponer los datos de la prenda y tú decides qué guardar. El estilista trabaja con los datos de texto de tus prendas, no con tus fotos. No usamos tus fotos para publicidad.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Wooutfit es gratis?</summary>
+            <div class="faq-answer">
+              <p>Sí, esta primera versión de Wooutfit es gratis.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Cuál es la edad mínima?</summary>
+            <div class="faq-answer">
+              <p>18 años. Wooutfit está dirigida exclusivamente a personas mayores de edad.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Cómo borro mi cuenta?</summary>
+            <div class="faq-answer">
+              <p>Desde la app, entra en Perfil → Cuenta → Eliminar cuenta. También puedes hacerlo desde la <a href="eliminar-cuenta/">página de eliminación de cuenta y datos</a> o escribiendo a <a href="mailto:wooutfit.support@gmail.com">wooutfit.support@gmail.com</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Cómo puedo contactar?</summary>
+            <div class="faq-answer">
+              <p>Escríbenos a <a href="mailto:wooutfit.support@gmail.com">wooutfit.support@gmail.com</a> o visita la página de <a href="soporte/">Soporte</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="uso-ia" aria-labelledby="uso-ia-title">
+      <div class="container">
+        <div class="ai-box">
+          <p class="eyebrow">Inteligencia artificial</p>
+          <h2 id="uso-ia-title">Uso responsable de la IA</h2>
+          <p><strong>Wooutfit</strong> es una aplicación móvil de armario digital y estilista personal con inteligencia artificial. Permite guardar prendas con fotos, organizar el armario, crear y guardar outfits y pedir ideas de estilo. Las funciones de IA se usan únicamente para proponer combinaciones de ropa y reconocer prendas a partir de una foto.</p>
+          <p><strong>Uso responsable de la IA:</strong> Wooutfit no genera ni permite generar imágenes íntimas o sexuales no consentidas (NCII, non-consensual intimate imagery), desnudos, deepfakes ni contenido sexual, y no utiliza las APIs de Google para crear, difundir o facilitar ese tipo de contenido. El uso de las APIs de Google se limita a la autenticación («Continuar con Google») y a las funciones de estilo descritas.</p>
+          <p>Si tienes dudas o quieres reportar un uso indebido, escríbenos a <a href="mailto:wooutfit.support@gmail.com">wooutfit.support@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
-    <div class="site-footer-inner">
-      <span>Wooutfit</span>
-      <span>Versión legal 1.8 · Actualizada el 25 de diciembre de 2026</span>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/icon-192.png" width="38" height="38" alt="">
+        <div>
+          <span>Wooutfit</span>
+          <p class="footer-tagline">Tu armario digital y estilista con IA.</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Enlaces legales">
+        <a href="terminos/">Términos</a>
+        <a href="privacidad/">Privacidad</a>
+        <a href="eliminar-cuenta/">Eliminar cuenta</a>
+        <a href="soporte/">Soporte</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>Solo para personas mayores de 18 años.</p>
+        <p>Versión legal 1.8 · Actualizada el 25 de diciembre de 2026.</p>
+        <p><a href="mailto:wooutfit.support@gmail.com">wooutfit.support@gmail.com</a></p>
+        <p class="footer-trademarks">Apple, el logotipo de Apple y App Store son marcas de Apple Inc. Google Play y el logotipo de Google Play son marcas de Google LLC.</p>
+      </div>
     </div>
   </footer>
+
+  <script>
+    // Único lugar para activar las insignias el día de la publicación.
+    var STORE_LINKS = {
+      ready: false,
+      apple: "https://apps.apple.com/es/app/idNUMERO",
+      google: "https://play.google.com/store/apps/details?id=com.wooutfit.app"
+    };
+
+    (function () {
+      if (!STORE_LINKS.ready) return;
+      var badges = document.querySelectorAll("[data-store]");
+      for (var i = 0; i < badges.length; i++) {
+        var badge = badges[i];
+        var url = STORE_LINKS[badge.getAttribute("data-store")];
+        if (!url || url.indexOf("idNUMERO") !== -1) continue;
+        badge.setAttribute("href", url);
+        badge.removeAttribute("aria-disabled");
+        badge.classList.remove("is-coming-soon");
+        var liveLabel = badge.getAttribute("data-live-label");
+        if (liveLabel) badge.setAttribute("aria-label", liveLabel);
+        var soon = badge.querySelector(".store-badge-soon");
+        if (soon) soon.hidden = true;
+      }
+    })();
+  </script>
 </body>
 </html>
