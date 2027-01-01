@@ -11,14 +11,7 @@
   <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-  <script>
-    try {
-      var savedTheme = localStorage.getItem("wooutfit-theme");
-      if (savedTheme === "dark" || savedTheme === "light") {
-        document.documentElement.setAttribute("data-theme", savedTheme);
-      }
-    } catch (error) {}
-  </script>
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/landing.css">
 </head>
 <body>
@@ -99,37 +92,5 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var toggle = document.getElementById("theme-toggle");
-      if (!toggle) return;
-      var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-      function currentTheme() {
-        var explicit = root.getAttribute("data-theme");
-        if (explicit === "dark" || explicit === "light") return explicit;
-        return media && media.matches ? "dark" : "light";
-      }
-      function syncLabel() {
-        var label = currentTheme() === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
-        toggle.setAttribute("aria-label", label);
-        toggle.setAttribute("title", label);
-      }
-      toggle.addEventListener("click", function () {
-        var next = currentTheme() === "dark" ? "light" : "dark";
-        root.setAttribute("data-theme", next);
-        try {
-          localStorage.setItem("wooutfit-theme", next);
-        } catch (error) {}
-        syncLabel();
-      });
-      if (media) {
-        if (media.addEventListener) media.addEventListener("change", syncLabel);
-        else if (media.addListener) media.addListener(syncLabel);
-      }
-      syncLabel();
-    })();
-  </script>
 </body>
 </html>
