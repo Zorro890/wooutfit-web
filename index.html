@@ -78,11 +78,11 @@
 
           <!-- Insignias de tiendas: su estado y URLs están en STORE_LINKS, al final de esta página. -->
           <div class="store-badges" role="group" aria-label="Aplicación próximamente en las tiendas">
-            <a class="store-badge is-coming-soon" data-store="apple" aria-disabled="true" aria-label="App Store: próximamente" data-live-label="Descargar Wooutfit en App Store">
+            <a class="store-badge is-coming-soon" data-store="apple" aria-disabled="true" aria-label="App Store: próximamente" data-live-label="Descargar Wooutfit en App Store" data-live-status="Ya disponible">
               <span class="store-badge-soon">Próximamente</span>
               <img class="store-badge-img store-badge-apple" src="assets/store-badges/app-store-es.svg" width="168" height="56" alt="App Store">
             </a>
-            <a class="store-badge is-coming-soon" data-store="google" aria-disabled="true" aria-label="Google Play: próximamente" data-live-label="Descargar Wooutfit en Google Play">
+            <a class="store-badge is-coming-soon" data-store="google" aria-disabled="true" aria-label="Google Play: próximamente" data-live-label="Descargar Wooutfit en Google Play" data-live-status="Ya disponible">
               <span class="store-badge-soon">Próximamente</span>
               <img class="store-badge-img store-badge-google" src="assets/store-badges/google-play-es.png" width="165" height="64" alt="Google Play">
             </a>
@@ -351,8 +351,9 @@
         badge.classList.remove("is-coming-soon");
         var liveLabel = badge.getAttribute("data-live-label");
         if (liveLabel) badge.setAttribute("aria-label", liveLabel);
-        var soon = badge.querySelector(".store-badge-soon");
-        if (soon) soon.hidden = true;
+        var status = badge.querySelector(".store-badge-soon");
+        var liveStatus = badge.getAttribute("data-live-status");
+        if (status && liveStatus) status.textContent = liveStatus;
       }
     })();
   </script>
