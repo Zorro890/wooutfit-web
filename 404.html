@@ -11,6 +11,14 @@
   <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("wooutfit-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (error) {}
+  </script>
   <link rel="stylesheet" href="/landing.css">
 </head>
 <body>
@@ -33,18 +41,24 @@
         <a href="/soporte/">Soporte</a>
       </nav>
 
-      <details class="mobile-nav">
-        <summary>Menú</summary>
-        <nav aria-label="Navegación principal móvil">
-          <a href="/#como-funciona">Cómo funciona</a>
-          <a href="/#funciones">Funciones</a>
-          <a href="/#preguntas">Preguntas</a>
-          <a href="/terminos/">Términos</a>
-          <a href="/privacidad/">Privacidad</a>
-          <a href="/eliminar-cuenta/">Eliminar cuenta</a>
-          <a href="/soporte/">Soporte</a>
-        </nav>
-      </details>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar a modo oscuro">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.5 8.5 0 1 0 20 14.2Z"/></svg>
+        </button>
+        <details class="mobile-nav">
+          <summary>Menú</summary>
+          <nav aria-label="Navegación principal móvil">
+            <a href="/#como-funciona">Cómo funciona</a>
+            <a href="/#funciones">Funciones</a>
+            <a href="/#preguntas">Preguntas</a>
+            <a href="/terminos/">Términos</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/eliminar-cuenta/">Eliminar cuenta</a>
+            <a href="/soporte/">Soporte</a>
+          </nav>
+        </details>
+      </div>
     </div>
   </header>
 
@@ -85,5 +99,37 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      if (!toggle) return;
+      var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+      function currentTheme() {
+        var explicit = root.getAttribute("data-theme");
+        if (explicit === "dark" || explicit === "light") return explicit;
+        return media && media.matches ? "dark" : "light";
+      }
+      function syncLabel() {
+        var label = currentTheme() === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
+        toggle.setAttribute("aria-label", label);
+        toggle.setAttribute("title", label);
+      }
+      toggle.addEventListener("click", function () {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("wooutfit-theme", next);
+        } catch (error) {}
+        syncLabel();
+      });
+      if (media) {
+        if (media.addEventListener) media.addEventListener("change", syncLabel);
+        else if (media.addListener) media.addListener(syncLabel);
+      }
+      syncLabel();
+    })();
+  </script>
 </body>
 </html>

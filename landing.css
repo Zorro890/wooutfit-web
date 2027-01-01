@@ -20,8 +20,31 @@
   --max-width: 1120px;
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #12100E;
+  --surface: #1C1814;
+  --tint: #181410;
+  --text: #F7F0E5;
+  --muted: #C8BCAA;
+  --border: rgba(247, 240, 229, 0.14);
+  --accent: #F7F0E5;
+  --accent-text: #12100E;
+  --accent-line: rgba(18, 16, 14, 0.18);
+  --accent-muted: rgba(18, 16, 14, 0.76);
+  --soft: #2A241D;
+  --focus: #9BB9FF;
+  --shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --bg: #12100E;
     --surface: #1C1814;
     --tint: #181410;
@@ -171,6 +194,7 @@ ul {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.55rem 1.1rem;
+  margin-left: auto;
   font-size: 0.87rem;
 }
 
@@ -185,6 +209,75 @@ ul {
 .site-nav a:hover {
   color: var(--text);
   border-bottom-color: currentColor;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--soft);
+}
+
+.theme-toggle svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+.theme-toggle .icon-moon {
+  display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+    display: block;
+  }
+
+  :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+    display: none;
+  }
 }
 
 .mobile-nav {
