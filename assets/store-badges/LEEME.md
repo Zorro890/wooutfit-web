@@ -7,4 +7,4 @@ Archivos descargados sin modificar de las fuentes oficiales:
 - `google-play-es.png`: insignia oficial «Disponible en Google Play» en español, descargada de Google Play:
   `https://play.google.com/intl/en_us/badges/static/images/badges/es-419_badge_web_generic.png`
 
-No modificar, recolorear ni redibujar estas imágenes. Se muestran dentro de tarjetas con margen suficiente y con la etiqueta «Próximamente» fuera de la insignia. El día del lanzamiento se activan cambiando `STORE_LINKS` al final de `index.html`.
+No modificar, recolorear ni redibujar estas imágenes. Se muestran dentro de tarjetas con margen suficiente. El estado y la URL de cada tienda están en `STORE_LINKS`, al final de `index.html` (App Store activa; Google Play como «Próximamente» hasta que su ficha pública esté disponible).

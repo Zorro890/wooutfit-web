@@ -4,10 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="robots" content="noindex, nofollow">
   <meta name="google-site-verification" content="7yK76MYWZx2okqUyBYvE6GE9K7b4EPYmIaiof2tSEDA">
   <title>Wooutfit — Tu armario digital y estilista con IA</title>
-  <meta name="description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <meta name="description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Ya disponible en App Store y muy pronto en Google Play.">
   <link rel="canonical" href="https://wooutfit.com/">
   <meta name="theme-color" content="#FAF2E8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#12100E" media="(prefers-color-scheme: dark)">
@@ -17,14 +16,14 @@
   <meta property="og:site_name" content="Wooutfit">
   <meta property="og:url" content="https://wooutfit.com/">
   <meta property="og:title" content="Wooutfit — Tu armario digital y estilista con IA">
-  <meta property="og:description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <meta property="og:description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Ya disponible en App Store y muy pronto en Google Play.">
   <meta property="og:image" content="https://wooutfit.com/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Wooutfit: tu armario digital y estilista con IA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Wooutfit — Tu armario digital y estilista con IA">
-  <meta name="twitter:description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Muy pronto en App Store y Google Play.">
+  <meta name="twitter:description" content="Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA. Ya disponible en App Store y muy pronto en Google Play.">
   <meta name="twitter:image" content="https://wooutfit.com/assets/images/og-image.png">
   <meta name="twitter:image:alt" content="Wooutfit: tu armario digital y estilista con IA">
 
@@ -77,7 +76,7 @@
           <h1 id="hero-title">Vístete con lo que ya tienes.</h1>
           <p class="lead">Organiza tu ropa, crea outfits para cada ocasión y pide ideas de estilo a tu estilista con IA.</p>
 
-          <!-- Insignias de tiendas: se activan cambiando STORE_LINKS al final de esta página. -->
+          <!-- Insignias de tiendas: su estado y URLs están en STORE_LINKS, al final de esta página. -->
           <div class="store-badges" role="group" aria-label="Aplicación próximamente en las tiendas">
             <a class="store-badge is-coming-soon" data-store="apple" aria-disabled="true" aria-label="App Store: próximamente" data-live-label="Descargar Wooutfit en App Store">
               <span class="store-badge-soon">Próximamente</span>
@@ -88,7 +87,7 @@
               <img class="store-badge-img store-badge-google" src="assets/store-badges/google-play-es.png" width="165" height="64" alt="Google Play">
             </a>
           </div>
-          <p class="hero-note">Muy pronto en App Store y Google Play. La app está en fase de pruebas.</p>
+          <p class="hero-note">Ya disponible en App Store. Muy pronto en Google Play.</p>
         </div>
 
         <div class="hero-visual">
@@ -337,19 +336,17 @@
   <script>
     // Único lugar para activar las insignias el día de la publicación.
     var STORE_LINKS = {
-      ready: false,
-      apple: "https://apps.apple.com/es/app/idNUMERO",
-      google: "https://play.google.com/store/apps/details?id=com.wooutfit.app"
+      apple: { ready: true, url: "https://apps.apple.com/es/app/wooutfit/id6852971346" },
+      google: { ready: false, url: "https://play.google.com/store/apps/details?id=com.wooutfit.app" }
     };
 
     (function () {
-      if (!STORE_LINKS.ready) return;
       var badges = document.querySelectorAll("[data-store]");
       for (var i = 0; i < badges.length; i++) {
         var badge = badges[i];
-        var url = STORE_LINKS[badge.getAttribute("data-store")];
-        if (!url || url.indexOf("idNUMERO") !== -1) continue;
-        badge.setAttribute("href", url);
+        var store = STORE_LINKS[badge.getAttribute("data-store")];
+        if (!store || !store.ready || !store.url || store.url.indexOf("idNUMERO") !== -1) continue;
+        badge.setAttribute("href", store.url);
         badge.removeAttribute("aria-disabled");
         badge.classList.remove("is-coming-soon");
         var liveLabel = badge.getAttribute("data-live-label");

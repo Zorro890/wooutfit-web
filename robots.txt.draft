@@ -1,5 +1,0 @@
-# BORRADOR: renombrar a robots.txt el día del lanzamiento, cuando se quite noindex.
-User-agent: *
-Allow: /
-
-Sitemap: https://wooutfit.com/sitemap.xml

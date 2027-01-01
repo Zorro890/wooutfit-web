@@ -1,6 +1,6 @@
 # Wooutfit — sitio legal
 
-Sitio estático con las páginas legales y de soporte de Wooutfit:
+Sitio estático con las páginas legales, de soporte y la landing de Wooutfit:
 
 - `index.html` (portada / landing)
 - `terminos/index.html`
@@ -13,17 +13,15 @@ Titular: Adam y Hector (provincia de Madrid, España). Contacto: `wooutfit.suppo
 
 El contenido legal se corresponde con la versión 1.8 de `src/content/legal.ts` de la app.
 
-Las páginas incluyen temporalmente `<meta name="robots" content="noindex, nofollow">`. Hay que quitarlo antes del lanzamiento público.
-
 No hay teléfono ni dirección en la página de soporte. El único contacto de soporte es `wooutfit.support@gmail.com`.
 
-## Landing (rama `landing`)
+## Landing
 
 - `landing.css`: estilos de la portada y de la 404. Las páginas legales siguen usando `styles.css` sin cambios.
 - `assets/images/`: icono, favicon, `apple-touch-icon`, imagen Open Graph (`og-image.png`) y capturas reales en WebP.
 - `assets/store-badges/`: insignias oficiales de App Store y Google Play, sin modificar (ver su `LEEME.md`).
-- Las URLs de las tiendas están solo en `STORE_LINKS`, al final de `index.html`. Con `ready: false` las insignias se muestran como «Próximamente» y sin enlace activo. El día del lanzamiento: poner `ready: true` y la URL de Apple con el número real de app.
-- `robots.txt.draft` y `sitemap.xml.draft`: borradores preparados, sin activar. El día del lanzamiento (al quitar `noindex`), renombrarlos a `robots.txt` y `sitemap.xml`.
+- Las URLs y el estado de las tiendas están solo en `STORE_LINKS`, al final de `index.html`. Ahora mismo App Store está activa (`ready: true`) y Google Play sigue como «Próximamente» (`ready: false`). Para activar Google Play: cambiar su `ready` a `true` cuando la ficha pública esté disponible.
+- `robots.txt` y `sitemap.xml`: activos. Las páginas ya no llevan `noindex, nofollow`.
 
 ### Ver en local
 
